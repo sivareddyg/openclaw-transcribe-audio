@@ -1,0 +1,10 @@
+{
+  "name": "@openclaw-local/transcribe-audio",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Narrow audio-transcription tool for OpenClaw agents (Gemini 2.5 Flash, read-only).",
+  "openclaw": {
+    "extensions": ["./index.mjs"]
+  }
+}
